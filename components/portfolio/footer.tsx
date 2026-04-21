@@ -101,7 +101,7 @@ export function Footer() {
 
         <div className="mt-12 pt-8 border-t border-border">
           <p className="text-center text-sm text-muted-foreground">
-            © {currentYear} {personalInfo.name}. Made with{" "}
+            © {currentYear} {personalInfo.name}. Mades with{" "}
             <Heart className="inline-block h-4 w-4 text-red-500 fill-red-500" />{" "}
             using Next.js & Tailwind CSS
           </p>
